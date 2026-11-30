@@ -176,6 +176,7 @@ Hover an item (or drag it onto the cursor) and press `Delete` to recycle it into
 materials. A popup lists what you will get; `Enter` confirms, `Escape` cancels. Config at
 `config/cjayride.RecycleItemsIntoParts.cfg`, shipped at mod defaults except for full resource
 return (you get all the materials back), with coins excluded and consumables/trophies/shards included.
+Materials you have not discovered yet are not returned.
 
 It needs *some* resolvable recipe to act -- raw materials and recipe-less drops just print "Cannot be
 recycled or unknown recipe" and are left alone. There's no "delete anything, return nothing" option.
