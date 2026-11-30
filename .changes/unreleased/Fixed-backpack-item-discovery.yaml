@@ -1,0 +1,5 @@
+kind: Fixed
+body: Items and trophies that go straight into your equipped backpack now unlock recipes, trophies and building pieces, even when your Hammer is stored in the backpack.
+time: 2026-01-01T00:00:00Z
+custom:
+  Mods: Vapok-AdventureBackpacks
