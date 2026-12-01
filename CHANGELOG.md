@@ -5,6 +5,28 @@ All notable changes to Fimbulwinter are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-12-01
+
+**Do I need to update?** Yes. The server and every player need this version; mismatched installs can be refused when joining.
+
+### Changed
+- Recycling an item no longer hands back materials you have not discovered yet.
+
+### Fixed
+- Items and trophies that go straight into your equipped backpack now unlock recipes, trophies and building pieces, even when your Hammer is stored in the backpack.
+
+### Mod updates
+- Jotunn 2.30.2 -> 2.30.3 (both)
+- AdventureBackpacks 2.4.7 -> 2.4.8 (both)
+- MyLittleUI 1.2.34 -> 1.2.35 (client)
+- ExtraSlots 1.2.24 -> 1.2.25 (both)
+- Server devcommands 1.116.0 -> 1.117.0 (both)
+- RecycleItemsIntoParts 1.8.10 -> 1.8.13 (client)
+- ServersideQoL 2.6.0 -> 2.6.2 (server)
+- ServersideQoL MultiplayerTweaks 2.6.0 -> 2.6.1 (server)
+
+Technical details: [GitHub Releases](https://github.com/ibfleming/fimbulwinter/releases)
+
 ## [3.0.1] - 2026-11-20
 
 **Do I need to update?** Yes. The server and every player need this version; mismatched installs can be refused when joining.
