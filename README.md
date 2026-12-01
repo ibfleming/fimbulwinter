@@ -29,17 +29,17 @@ client profile automatically.
 | denikson-BepInExPack_Valheim | 5.4.2360 | loader |
 | ValheimModding-YamlDotNet | 16.3.1 | library |
 | shudnal-ConditionalConfigSync | 1.0.11 | server-enforced config |
-| ValheimModding-Jotunn | 2.30.2 | library -- both sides, see "AdventureBackpacks" |
-| **Vapok-AdventureBackpacks** | 2.4.7 | tiered biome backpacks -- **required for every player**, see below |
-| **shudnal-MyLittleUI** | 1.2.34 | tooltips, production timers, chest preview, multicraft, weather |
-| **shudnal-ExtraSlots** | 1.2.24 | equipment + quick slots |
+| ValheimModding-Jotunn | 2.30.3 | library -- both sides, see "AdventureBackpacks" |
+| **Vapok-AdventureBackpacks** | 2.4.8 | tiered biome backpacks -- **required for every player**, see below |
+| **shudnal-MyLittleUI** | 1.2.35 | tooltips, production timers, chest preview, multicraft, weather |
+| **shudnal-ExtraSlots** | 1.2.25 | equipment + quick slots |
 | **Toxo-CraftFromChests** | 0.4.0 | craft/build/fuel from nearby chests |
 | **Neobotics-HUDCompass** | 1.2.1 | compass bar |
 | **JoelOliMclean-NoRainDamage** | 1.3.2 | no weather decay on builds |
 | **korCaptain-NullReferenceFix** | 1.0.50 | stability |
-| **JereKuusela-Server_devcommands** | 1.116.0 | admin console on a dedicated server (see below) |
+| **JereKuusela-Server_devcommands** | 1.117.0 | admin console on a dedicated server (see below) |
 | **Crystal-DeathPenalty** | 1.3.1 | tunes skill loss on death |
-| **cjayride-RecycleItemsIntoParts** | 1.8.10 | recycle items into parts (`Delete`, with a confirm popup) |
+| **cjayride-RecycleItemsIntoParts** | 1.8.13 | recycle items into parts (`Delete`, with a confirm popup) |
 | **ComfyMods-Gizmo** | 1.16.0 | free build-piece rotation on all three axes |
 | **Searica-Extra_Snap_Points_Made_Easy** | 2.2.0 | extra snap points, manual/grid snapping |
 | **Ostrix-AdvancedTerrainModifiersCompatible** | 1.4.8 | square hoe/cultivator tools, radius + hardness scroll, precision raise, terrain reset |
@@ -49,13 +49,13 @@ client profile automatically.
 
 | Module | Version | Role |
 |---|---|---|
-| ArgusMagnus-ServersideQoL | 2.6.0 | (suite core) |
+| ArgusMagnus-ServersideQoL | 2.6.2 | (suite core) |
 | `_AutoStore` | 2.5.1 | auto-pickup, auto-sort, stack-to-chest |
 | `_ContainerSizes` | 2.0.11 | bigger chest grids |
 | `_AutoProcess` | 2.3.0 | auto-feed smelters/kilns from nearby chests |
 | `_LetItFloat` | 2.6.0 | items float instead of sinking |
 | `_JustSleep` | 2.0.11 | majority-vote sleep skip |
-| `_MultiplayerTweaks` | 2.6.0 | desync fixes (ownership assignment) |
+| `_MultiplayerTweaks` | 2.6.1 | desync fixes (ownership assignment) |
 
 Server-authoritative and works with **unmodded and console clients**, so none of it costs a player
 anything to install.
@@ -176,6 +176,7 @@ Hover an item (or drag it onto the cursor) and press `Delete` to recycle it into
 materials. A popup lists what you will get; `Enter` confirms, `Escape` cancels. Config at
 `config/cjayride.RecycleItemsIntoParts.cfg`, shipped at mod defaults except for full resource
 return (you get all the materials back), with coins excluded and consumables/trophies/shards included.
+Materials you have not discovered yet are not returned.
 
 It needs *some* resolvable recipe to act -- raw materials and recipe-less drops just print "Cannot be
 recycled or unknown recipe" and are left alone. There's no "delete anything, return nothing" option.
