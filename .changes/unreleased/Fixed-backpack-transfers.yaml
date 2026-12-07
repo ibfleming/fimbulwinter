@@ -1,0 +1,5 @@
+kind: Fixed
+body: Moving items in and out of backpacks is more reliable, including with other mods that add containers.
+time: 2026-12-07T00:00:00Z
+custom:
+  Mods: Vapok-AdventureBackpacks
