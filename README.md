@@ -30,7 +30,7 @@ client profile automatically.
 | ValheimModding-YamlDotNet | 16.3.1 | library |
 | shudnal-ConditionalConfigSync | 1.0.11 | server-enforced config |
 | ValheimModding-Jotunn | 2.30.3 | library -- both sides, see "AdventureBackpacks" |
-| **Vapok-AdventureBackpacks** | 2.4.8 | tiered biome backpacks -- **required for every player**, see below |
+| **Vapok-AdventureBackpacks** | 2.4.12 | tiered biome backpacks -- **required for every player**, see below |
 | **shudnal-MyLittleUI** | 1.2.35 | tooltips, production timers, chest preview, multicraft, weather |
 | **shudnal-ExtraSlots** | 1.2.25 | equipment + quick slots |
 | **Toxo-CraftFromChests** | 0.4.0 | craft/build/fuel from nearby chests |
