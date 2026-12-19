@@ -207,3 +207,14 @@ non-default binds are where they are:
   earlier ExtraSlots, MyLittleUI, HUDCompass and Gizmo notes above, none from AdventureBackpacks. This
   batch adds no keybind (the new gamepad tab button is `JoyRTrigger + JoyRStick`). They still need
   the owner to accept them in `ci/keybinds-accepted.txt`.
+
+### Server_devcommands 1.120.0 config review
+
+- **`Disable debug mode keys`** changed from a boolean to a comma-separated list of keys to disable
+  (changelog 1.118). Our old `true` would now be read as a key named `true` and disable nothing, so it
+  is set to the full list the old setting covered (`killenemies, removedrops, fly, nocost`). Admin
+  binds in `binds.yaml` are unaffected (they run commands, not the vanilla debug keys).
+- **`Kill destroys spawners`** was replaced by `Kill and remove exclusions` (1.118). Ours equalled the
+  old default (`true`), so no customisation is lost; the new setting keeps its upstream default
+  (`SpawnArea`).
+- Keybind audit: no `**new**` rows in this batch.

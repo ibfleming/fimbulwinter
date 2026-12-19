@@ -34,14 +34,14 @@ client profile automatically.
 | **shudnal-MyLittleUI** | 1.2.35 | tooltips, production timers, chest preview, multicraft, weather |
 | **shudnal-ExtraSlots** | 1.2.25 | equipment + quick slots |
 | **Toxo-CraftFromChests** | 0.4.0 | craft/build/fuel from nearby chests |
-| **Neobotics-HUDCompass** | 1.2.1 | compass bar |
+| **Neobotics-HUDCompass** | 1.2.2 | compass bar |
 | **JoelOliMclean-NoRainDamage** | 1.3.2 | no weather decay on builds |
 | **korCaptain-NullReferenceFix** | 1.0.50 | stability |
-| **JereKuusela-Server_devcommands** | 1.117.0 | admin console on a dedicated server (see below) |
+| **JereKuusela-Server_devcommands** | 1.120.0 | admin console on a dedicated server (see below) |
 | **Crystal-DeathPenalty** | 1.3.1 | tunes skill loss on death |
 | **cjayride-RecycleItemsIntoParts** | 1.8.13 | recycle items into parts (`Delete`, with a confirm popup) |
 | **ComfyMods-Gizmo** | 1.16.0 | free build-piece rotation on all three axes |
-| **Searica-Extra_Snap_Points_Made_Easy** | 2.2.0 | extra snap points, manual/grid snapping |
+| **Searica-Extra_Snap_Points_Made_Easy** | 2.3.0 | extra snap points, manual/grid snapping |
 | **Ostrix-AdvancedTerrainModifiersCompatible** | 1.4.8 | square hoe/cultivator tools, radius + hardness scroll, precision raise, terrain reset |
 | **Zenox-ServerConnect** | 1.0.14 | one-click main-menu connect button |
 

@@ -1,0 +1,5 @@
+kind: Fixed
+body: Ashwood stairs now snap into place correctly when building.
+time: 2026-01-01T00:00:00Z
+custom:
+  Mods: Searica-Extra_Snap_Points_Made_Easy
