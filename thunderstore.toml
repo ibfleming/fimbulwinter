@@ -29,22 +29,22 @@ ValheimModding-Jotunn = "2.30.3"
 
 # ── Content (both sides, ModRequired -- the one exception to the
 #    "no content mods" rule; needs Jotunn on both sides) ──────
-Vapok-AdventureBackpacks = "2.4.11"
+Vapok-AdventureBackpacks = "2.4.12"
 
 # ── Client UI / QoL ───────────────────────────────────────────
 shudnal-MyLittleUI = "1.2.35"
 shudnal-ExtraSlots = "1.2.25"
 Toxo-CraftFromChests = "0.4.0"
-Neobotics-HUDCompass = "1.2.1"
+Neobotics-HUDCompass = "1.2.2"
 JoelOliMclean-NoRainDamage = "1.3.2"
 korCaptain-NullReferenceFix = "1.0.50"
-JereKuusela-Server_devcommands = "1.117.0"
+JereKuusela-Server_devcommands = "1.120.0"
 Crystal-DeathPenalty = "1.3.1"
 cjayride-RecycleItemsIntoParts = "1.8.13"
 
 # ── Client-only building ────────────────────────────────────────
 ComfyMods-Gizmo = "1.16.0"
-Searica-Extra_Snap_Points_Made_Easy = "2.2.0"
+Searica-Extra_Snap_Points_Made_Easy = "2.3.0"
 Ostrix-AdvancedTerrainModifiersCompatible = "1.4.8"
 Zenox-ServerConnect = "1.0.14"
 

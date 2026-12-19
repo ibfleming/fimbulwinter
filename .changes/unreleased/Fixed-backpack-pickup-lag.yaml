@@ -1,0 +1,5 @@
+kind: Fixed
+body: Picking up loot while wearing a backpack no longer causes stutters, especially with many items at once.
+time: 2026-01-01T00:00:00Z
+custom:
+  Mods: Vapok-AdventureBackpacks
